@@ -48,4 +48,3 @@ RUN git config --global --add safe.directory /workspace
 
 # Back to root
 USER root
-
