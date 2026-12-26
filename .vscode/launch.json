@@ -16,17 +16,6 @@
                 "--nothreading"
             ],
             "django": true
-        },
-        {
-            "name": "dbfimport",
-            "type": "python",
-            "request": "launch",
-            "program": "${workspaceFolder}/manage.py",
-            "console": "integratedTerminal",
-            "args": [
-                "dbfimport"
-            ],
-            "django": true
         }
     ]
 }

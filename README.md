@@ -34,6 +34,16 @@ Open the repo in VS Code or GitHub Codespaces with the Dev Containers extension.
 
 Requires a running PostgreSQL instance - see `skoufas_library_project/settings.py` for the expected `DJANGO_DATABASE_*` environment variables.
 
+### Sample data
+
+```
+./scripts/restart   # asks first; add --no-input to skip the question
+```
+
+Drops the local development database and recreates it with about 20 books, two of them with a cover, plus two made-up borrowers and their loans. Log in as `admin` / `admin`.
+
+It refuses to run unless `DJANGO_DEBUG` is set, the database host is local, and the database holds at most 500 books. Uploaded files in `media/` are left alone.
+
 ## License
 
 [GNU Affero General Public License v3.0](LICENSE)
