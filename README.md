@@ -44,6 +44,14 @@ Drops the local development database and recreates it with about 20 books, two o
 
 It refuses to run unless `DJANGO_DEBUG` is set, the database host is local, and the database holds at most 500 books. Uploaded files in `media/` are left alone.
 
+### Checking the number of copies
+
+```
+skoufas-library checkcopies --site-url https://library.example
+```
+
+The DBF import raised the number of copies of many books. This lists the imported books whose total looks wrong, with a link to each one in the admin. It changes nothing.
+
 ## License
 
 [GNU Affero General Public License v3.0](LICENSE)
