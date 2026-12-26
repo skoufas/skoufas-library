@@ -668,15 +668,6 @@ wheels = [
 ]
 
 [[package]]
-name = "dbfread"
-version = "2.0.7"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/ad/ae/a5891681f5012724d062a4ca63ec2ff539c73d5804ba594e7e0e72099d3f/dbfread-2.0.7.tar.gz", hash = "sha256:07c8a9af06ffad3f6f03e8fe91ad7d2733e31a26d2b72c4dd4cfbae07ee3b73d", size = 33212, upload-time = "2016-11-25T11:25:01.408Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/4c/94/51349e43503e30ed7b4ecfe68a8809cdb58f722c0feb79d18b1f1e36fe74/dbfread-2.0.7-py2.py3-none-any.whl", hash = "sha256:f604def58c59694fa0160d7be5d0b8d594467278d2bb6a47d46daf7162c84cec", size = 20018, upload-time = "2016-11-25T11:27:36.001Z" },
-]
-
-[[package]]
 name = "defusedxml"
 version = "0.7.1"
 source = { registry = "https://pypi.org/simple" }
@@ -1791,15 +1782,6 @@ wheels = [
 ]
 
 [[package]]
-name = "pytz"
-version = "2026.6"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/f5/b0/168030b0bfcc334cf09fa3313afdb888d892c8a0027324683d1de0ec277e/pytz-2026.6.tar.gz", hash = "sha256:3b0fc2727707663d6e517936f444fd8a8b240f1fc32f4bf7ee03274245945284", size = 318520, upload-time = "2026-10-29T09:05:47.011Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/b6/25/564f3fc5b70c1398d706c51f2b1470d0ea0b1b2f96fee67877b6f5bdf3b6/pytz-2026.6-py2.py3-none-any.whl", hash = "sha256:7fed3fee8fd6bd4a2b7b75a8d56021d0624127bf69bd5691f115db929ac570b3", size = 506321, upload-time = "2026-10-29T09:05:45.14Z" },
-]
-
-[[package]]
 name = "pyyaml"
 version = "6.0.5"
 source = { registry = "https://pypi.org/simple" }
@@ -2012,20 +1994,6 @@ wheels = [
 ]
 
 [[package]]
-name = "skoufas-dbf-reader"
-version = "2026.7.5"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "dbfread" },
-    { name = "pyyaml" },
-    { name = "snakemd" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/3a/c6/87544c58f9482d273e7831cec863225355ccdbf6627fd2617e3844516d3c/skoufas_dbf_reader-2026.7.5.tar.gz", hash = "sha256:67027152000458e96b3eb4e994c3c78241e4cf6be10a556db08386334bab262e", size = 3307338, upload-time = "2026-07-04T23:15:56.664Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/13/52/ba04e4f7bc71ed0e2dc906b1eddbb88028c558c2f67b02740c3b954a026a/skoufas_dbf_reader-2026.7.5-py3-none-any.whl", hash = "sha256:bc4cfaad7e3a2ef98b686a10aa615d09ed46307897974954a99d10e91bf74487", size = 3433847, upload-time = "2026-07-04T23:15:54.415Z" },
-]
-
-[[package]]
 name = "skoufas-library"
 version = "1.0.0"
 source = { editable = "." }
@@ -2045,10 +2013,7 @@ dependencies = [
     { name = "psycopg2" },
     { name = "pymarc" },
     { name = "python-stdnum" },
-    { name = "pytz" },
-    { name = "pyyaml" },
     { name = "requests" },
-    { name = "skoufas-dbf-reader" },
 ]
 
 [package.optional-dependencies]
@@ -2108,25 +2073,13 @@ requires-dist = [
     { name = "pytest-mock", marker = "extra == 'test'" },
     { name = "pytest-runner", marker = "extra == 'test'" },
     { name = "python-stdnum" },
-    { name = "pytz" },
-    { name = "pyyaml" },
     { name = "requests" },
     { name = "ruff", marker = "extra == 'test'" },
     { name = "shellcheck-py", marker = "extra == 'test'" },
-    { name = "skoufas-dbf-reader", specifier = "==2026.7.5" },
     { name = "toml", marker = "extra == 'test'" },
     { name = "types-markdown", marker = "extra == 'test'" },
 ]
 provides-extras = ["test"]
-
-[[package]]
-name = "snakemd"
-version = "2.4.1"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/22/51/d4f3bc43678766af9a9f43958cb64e73eb65368146e9d3a53f02fb56e526/snakemd-2.4.1.tar.gz", hash = "sha256:574b232a61177d74270cff3d855b4eb8392f21bba7f02287f350daf3ac34c620", size = 24280, upload-time = "2026-05-30T14:25:53.397Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/be/cc/c99dcb7f30ed5872440c7a9ab37cfb693fc584fe00539779371718640068/snakemd-2.4.1-py3-none-any.whl", hash = "sha256:3f1cc8547dbd5b28114be8c4a933159703ff81f0f1332ef4c03150a74193e60c", size = 24768, upload-time = "2026-05-30T14:25:52.386Z" },
-]
 
 [[package]]
 name = "sortedcontainers"
